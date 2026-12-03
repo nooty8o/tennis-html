@@ -1,0 +1,104 @@
+<html>
+<head>
+	<link rel="stylesheet" type="text/css" href="index.css">
+	<SCRIPT LANGUAGE="JavaScript">
+
+<!-- Original: Alex Tu <boudha1@hotmail.com> -->
+<!-- Web Site:  http://www.geocities.com/MadisonAvenue/4368 -->
+
+
+
+<!-- Begin
+function formHandler(form){
+var URL = document.form.site.options[document.form.site.selectedIndex].value;
+window.location.href = URL;
+// End -->
+}
+</SCRIPT>
+	<title> Tennis Rules </title>
+</head>
+<body>
+
+<center>
+	<h1> The Rules of Tennis </h1>
+	<h4> Produced by Nathaniel Perez - 4587 1809 </h4>
+<form name="form">
+<select name="site" size=1>
+<option value="">Go to....
+<option value="https://www.usopen.org/en_US/scores/">US Open Updates
+<option value="https://www.youtube.com/watch?v=EWqJqZ5PVVg&list=PL_2A0MxHOgdat9cZBKBrw7PD8LusOYIlP">US Open Highlights
+<option value="http://www.tennis.com/rankings/ATP/">Men's Tennis Ranks
+<option value="https://www.wtatennis.com/rankings">Women's Tennis Ranks
+</select>
+<input type=button value="Go!" onClick="javascript:formHandler()">
+</form>
+
+		<tr>
+			<th> <b> <a href= "index.html"> Index Page</a> &#160; &#160; &#160; &#160; </b> </th>
+			<th> <b> <a href= "mypage1.html"> Rules</a> &#160; &#160; &#160; &#160; </b> </th>
+			<th> <b> <a href= "mypage2.html"> Professional Players </a> </b> </th>
+</center>
+<p>&#160;
+<p>&#160;
+<h2> Tennis Rules </h2>
+<ul>
+		<li> A ball must land within bounds for play to continue; if a player hits the ball outside of bounds, this results in the loss of the point for them.
+		<li> Players/teams cannot touch the net or posts or cross onto the opponent's side.
+		<li> Players/teams cannot <u>carry</u> the ball or <u>catch</u> it with the racquet.
+		<li> Players cannot hit the ball <u>twice</u>.
+		<li> A serve must bounce first before the receiving player can return it.
+		<li> A player that does not return a live ball before it bounces twice loses the point.
+</ul>
+<p>	
+<h2> Equipment </h2>
+	<ul>
+		<li> A racquet must be used by a player, which includes a handle, a frame and a strings that are in the form of a crisscross weaving which is used for hitting the ball.
+		<li> The tennis ball that is used is usually yellow when played in tournaments and other competitive matches.
+		<li> The dimensions of the ball is 2-1/2 to 2-5/8 inches in diameter.
+	</ul>
+<p></p>
+<h2> The Court </h2>
+	<ul>
+		<li> <b>Baseline - </b> Baselines are the lines on either end of the court that display the boundaries of play. Players serve behind the baseline.
+		<li> <b>Center Mark - </b> The center mark determines the two halves of the tennis court. It mainly helps with service to determine where a player should stand prior to serving.
+		<li> <b>Service Line - </b> The service line separates the forecourt from the back court, and it also marks the length of the service box.
+		<li> <b>Singles Sideline - </b> The singles sideline is the innermost line running lengthwise and determines the boundary of play for singles matches as well as the width of the service box.
+	</ul>
+<p>
+<center>
+<script>
+var i = 0; 			// Start Point
+var images = [];	// Images Array
+var time = 5000;	// Time Between Switch
+	 
+// Image List
+images[0]= 'racquet.jpg';
+images[1]= "ball.jpg";
+images[2]= "court.png";
+
+// Change Image
+function changeImg(){
+	document.slide.src = images[i];
+
+	// Check If Index Is Under Max
+	if(i < images.length - 1){
+	  // Add 1 to Index
+	  i++; 
+	} else { 
+		// Reset Back To O
+		i = 0;
+	}
+
+	// Run function every x seconds
+	setTimeout("changeImg()", time);
+}
+
+// Run function when page loads
+window.onload=changeImg;
+<!-- source of javascript: https://www.youtube.com/watch?v=4YQ4svkETS0 -->
+</script>
+<img name="slide" width="600" height="500"
+<!-- image source:https://balwyncc.org.au/tennis/-->
+</center>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<html>
+<head>
+	<link rel="stylesheet" type="text/css" href="index.css">
+	<SCRIPT LANGUAGE="JavaScript">
+
+<!-- Original: Alex Tu <boudha1@hotmail.com> -->
+<!-- Web Site:  http://www.geocities.com/MadisonAvenue/4368 -->
+
+
+
+<!-- Begin
+function formHandler(form){
+var URL = document.form.site.options[document.form.site.selectedIndex].value;
+window.location.href = URL;
+// End -->
+}
+</SCRIPT>
+<script language="JavaScript">  
+
+<!--
+
+function newWin(foto)
+  {
+  nImage = new Image();
+  nImage.src = foto;
+  width = screen.width;
+  height = screen.height;
+  i = nImage.width;
+  j = nImage.height;
+  k = 'no';
+    if (i > screen.width)
+      {
+        i = screen.width - 80;
+        j = nImage.height + 30;
+        k = 'yes';
+       }
+     if (j > screen.height)
+       {
+         j = screen.height - 100;
+         i = nImage.width + 40;
+         k = 'yes';
+       }
+     if (width == 0 || height == 0)
+       {
+         i = 640;
+         j = 480;
+         k = 'yes';
+       }
+     else
+       {
+         i = i + 40
+         j = j + 30
+       }
+  myWin= open("", "_blank", 
+  "width="+i+",height="+j+",status=no,toolbar=no,menubar=no,scrollbars="+k+",resizable="+k+"");
+  myWin.document.open();
+  myWin.document.write("<html><head><title>Ôîòî</title></head><body bgcolor='#C0C0C0' leftmargin='7'><p align='center' style='margin-left: 10; margin-top: 10'><img border='0' src='");
+  myWin.document.write(foto);
+  myWin.document.write("'></p></body></html>");
+  myWin.document.close();}
+
+//-->
+
+</script>
+	<title> Professional Players </title>
+</head> 
+
+<body>
+	<center>
+		<h1> Professional Players</h1>
+		
+		<h4> Produced by Nathaniel Perez - 4587 1809 </h4>
+<center>
+<form name="form">
+<select name="site" size=1>
+<option value="">Go to....
+<option value="https://www.usopen.org/en_US/scores/">US Open Updates
+<option value="https://www.youtube.com/watch?v=EWqJqZ5PVVg&list=PL_2A0MxHOgdat9cZBKBrw7PD8LusOYIlP">US Open Highlights
+<option value="http://www.tennis.com/rankings/ATP/">Men's Tennis Ranks
+<option value="https://www.wtatennis.com/rankings">Women's Tennis Ranks
+</select>
+<input type=button value="Go!" onClick="javascript:formHandler()">
+</form>
+</center>
+		<tr>
+			<th> <b> <a href= "index.html"> Index Page</a> &#160; &#160; &#160; &#160; </b> </th>
+			<th> <b> <a href= "mypage1.html"> Rules </a> &#160; &#160; &#160; &#160; </b> </th>
+			<th> <b> <a href= "mypage2.html"> Professional Players </a> </b> </th>
+	</center>
+<center>
+	<h2> Brief Information about Three Male Professional Players </h2>
+</center>
+<p>	<ul>
+		<li> <b> Roger Federer - </b>Roger Federer was among his country's top junior tennis players by age 11. He turned pro in 1998, and with his victory at Wimbledon in 2003 he became the first Swiss man to win a Grand Slam singles title. Federer has won a record-setting 20 Grand Slam singles championships. In July 2017, the tennis star won a record-breaking eighth Wimbledon title, at the age of 35. At Wimbledon in 2001, he caused a sensation by knocking out reigning singles champion Pete Sampras in the fourth round. In 2003, following a successful season on grass, Federer became the first Swiss man to win a Grand Slam title when he emerged victorious at Wimbledon.
+	</ul>
+	<ul>
+		<li> <b> Novak Djokovic - </b> Born in Serbia in 1987, Novak Djokovic began playing tennis at age 4, and was sent to train in Germany at age 13. After a steady ascent to the top levels of the sport, he won the Australian Open in 2008 and led the Serbian national team to its first Davis Cup win in 2010. In 2011, he claimed three of four Grand Slams and compiled a 43-match winning streak en route to the world's No. 1 ranking. With his first French Open win in 2016, he became the first man since Rod Laver in 1969 to hold all four major titles at once.
+	</ul>	
+	<ul>
+		<li> <b> Rafael Nadal - </b>Rafael Nadal began playing tennis at age three and turned pro at 15. Known as the "King of Clay" for his skill playing on clay courts, as well as his topspin-heavy shots and tenacity, Nadal has won a record 12 French Open singles titles and ranks second all-time in the men's game with 18 Grand Slam titles. When Nadal was just 12 years old, he won the Spanish and European tennis titles in his age group. He turned professional at age 15.
+		<!--sources: https://www.biography.com/athlete/novak-djokovic, https://www.biography.com/athlete/rafael-nadal and https://www.biography.com/athlete/roger-federer -->
+	</ul>
+</p>
+<p></p>
+<br>
+<br>
+<p align="center">
+<a href="#" onClick="newWin('rfederer.jpg')"><img border="0" src="rfederer.jpg" width="250" height="200"></a>
+<!-- image source: http://news.coral.co.uk/other/tennis/federer-focussing-on-french-open_188426.html -->
+<a href="#" onClick="newWin('djok.jpg')"><img border="0" src="djok.jpg" width="250" height="200"></a>
+<!-- image source: https://sports.mb.com.ph/2019/08/31/heckler-helps-almost-pain-free-djokovic-to-us-open-win/-->
+<a href="#" onClick="newWin('nadal.jpg')"><img border="0" src="nadal.jpg" width="250" height="200"></a>
+<!-- image source: http://www.freemalaysiatoday.com/category/sports/2017/09/09/awe-inspiring-nadal-crushes-del-potro-to-reach-final/-->
+</p>
+
+	<br>
+
+<p>
+
+
+
+
+
+</body
+</html>
